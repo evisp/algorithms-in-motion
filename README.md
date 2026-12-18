@@ -1,33 +1,32 @@
-# 01 · Rapidly-exploring Christmas Tree
+# Algorithms in Motion
 
-![Rapidly-exploring Christmas Tree](media/rapidly_exploring_christmas_tree.gif)
+Short animated visualizations of ideas from robotics, motion planning and
+machine learning. Each entry is one self-contained folder with its code,
+a short explanation and the rendered media.
 
-A Rapidly-exploring Random Tree (RRT) grows on a gray occupancy map whose free
-space has the shape of a Christmas tree. Nobody draws the tree: it appears
-because the planner explores all of the free space.
+| #  | Title | Idea | Preview |
+|----|-------|------|---------|
+| 01 | [Rapidly-exploring Christmas Tree](01-rapidly-exploring-christmas-tree/) | An RRT grows inside a tree-shaped free space; ornaments are obstacles with safety zones | [GIF](01-rapidly-exploring-christmas-tree/media/rapidly_exploring_christmas_tree.gif) |
 
-- **Ornaments are obstacles.** Each one is wrapped in layered safety zones; the
-  outermost (dashed) ring is the margin the planner may not cross.
-- **The gold garland is the planned path**, shortened and smoothed so it stays
-  collision-free while weaving between the safety zones.
-- **A robot** with its own safety envelope follows the path; the star lights up
-  when it reaches the goal.
-
-## Run
+## Setup (Ubuntu)
 
 ```bash
-python xmas_rrt.py keyframes   # three stills in media/
-python xmas_rrt.py video       # MP4 (1080x1080) + GIF (600 px) in media/
-SEED=5 python xmas_rrt.py video  # a different random tree
+sudo apt update && sudo apt install -y python3-venv ffmpeg libcairo2
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
 ```
 
-## Things to tweak
+Then run any entry from its folder, for example:
 
-| What | Where in `xmas_rrt.py` |
-|------|------------------------|
-| Tree shape | `TIERS`, `TRUNK` |
-| Ornament positions and colors | `ORNAMENTS` |
-| Safety-zone radii | `RINGS` (the last one is the planner's limit) |
-| Number of nodes, step size | `plan(seed, n_nodes, step)` |
-| Timing of each phase | the `T_*` lines at the top of `render()` |
-| Caption | end of `render()` |
+```bash
+cd 01-rapidly-exploring-christmas-tree
+python xmas_rrt.py video
+```
+
+## Adding a new entry
+
+1. Create a folder `NN-short-name/` with the script, a `README.md` and a `media/` folder.
+2. Add any new libraries to `requirements.txt`.
+3. Add a row to the table above.

@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Scratch renders (keep final media in each entry's media/ folder)
+frames/
+scratch/
+*_test.*
+
+# Editors / OS
+.DS_Store
+*:Zone.Identifier
