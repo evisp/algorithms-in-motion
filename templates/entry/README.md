@@ -14,9 +14,9 @@ Two or three short paragraphs: the everyday question, what the viewer sees, and 
 
 <table>
   <tr>
-    <td width="33%"><img src="media/key1.png" alt=""></td>
-    <td width="33%"><img src="media/key2.png" alt=""></td>
-    <td width="33%"><img src="media/key3.png" alt=""></td>
+    <td width="33%"><img src="media/key1_start.png" alt=""></td>
+    <td width="33%"><img src="media/key2_middle.png" alt=""></td>
+    <td width="33%"><img src="media/key3_result.png" alt=""></td>
   </tr>
   <tr>
     <td align="center"><sub>1. …</sub></td>

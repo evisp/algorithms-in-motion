@@ -76,7 +76,8 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "keyframes"
     scene = Scene()
     if mode == "keyframes":
-        export.stills(scene.render, {"key1": 1.0, "key2": 3.0, "key3": 5.0, "cover": 5.0}, MEDIA)
+        export.stills(scene.render, {"key1_start": 1.0, "key2_middle": 3.0, "key3_result": 5.0,
+                                     "cover": 5.0}, MEDIA)
     elif mode == "preview":
         export.stills(scene.render, {"preview": float(sys.argv[2]) if len(sys.argv) > 2 else 3.0}, MEDIA)
     elif mode == "video":

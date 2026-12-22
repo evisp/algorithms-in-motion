@@ -84,6 +84,7 @@ In every animation, the colors mean the same thing:
 | Gold `#F5C451` | the answer: the path found, the best result |
 | Coral `#FF5D73` | risk: obstacles, errors |
 | White `#EEF2F6` | the robot or agent |
+| Violet `#A78BFA` | a second series when comparing methods |
 
 ## Repository layout
 

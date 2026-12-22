@@ -49,6 +49,8 @@ sudo apt install -y ffmpeg libcairo2     # system packages, if missing
 - `render(t)` returns one BGR frame for any time t; stills, previews and video all use it.
 - Fixed random seed, so everyone gets the same video.
 - Commands: `python main.py keyframes | video | preview <t>`.
+- Keyframes are named `key1_<moment>.png`, `key2_<moment>.png`, `key3_<moment>.png`
+  (e.g. `key1_growth`, `key2_path`, `key3_final`) plus `cover.png`; the README shows the three keys.
 - Speed target: under 0.2 s per frame. Draw static things once (`Scene._base`).
 
 ## Workflow for a new entry
