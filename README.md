@@ -29,9 +29,11 @@
       <br><sub>Rapidly-exploring random tree with safety zones</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <br><br><br><b>#02 · 5 goals at once.</b>
-      <br><sub>Potential fields: why a robot pulled in five directions goes nowhere</sub>
-      <br><br><i>January 2027</i>
+      <a href="entries/02-five-goals/">
+        <img src="entries/02-five-goals/media/02-five-goals.gif" alt="A robot pulled by five goals at once stops in the empty middle, then reaches all five one at a time">
+      </a>
+      <br><b>#02 · 5 goals at once.</b>
+      <br><sub>Potential fields: when every pull cancels out</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <br><br><br><b>#03 · Motivation is open-loop.</b>
@@ -43,7 +45,11 @@
 
 ## Next up
 
-Two new entries a month in 2027. Coming soon:
+Two new entries a month in 2027.
+
+**#03 · Motivation is open-loop. Habits are closed-loop.** Feedback control: why small corrections beat a big start.
+
+Coming later:
 
 - **How does GPS find your route?** Dijkstra's algorithm spreading across the streets of Tirana.
 - **Circles that draw a heart.** A Fourier series, just in time for Valentine's Day.
