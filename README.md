@@ -36,9 +36,11 @@
       <br><sub>Potential fields: when every pull cancels out</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <br><br><br><b>#03 · Motivation is open-loop.</b>
-      <br><sub>Feedback control: why small corrections beat a big start</sub>
-      <br><br><i>January 2027</i>
+      <a href="entries/03-open-vs-closed-loop/">
+        <img src="entries/03-open-vs-closed-loop/media/03-open-vs-closed-loop.gif" alt="Two robots in the same wind: a comet that launches big and drifts off, and a string of small corrected steps that arrives">
+      </a>
+      <br><b>#03 · Motivation is open-loop.</b>
+      <br><sub>Feedback control: small corrections beat a big start</sub>
     </td>
   </tr>
 </table>
@@ -47,11 +49,10 @@
 
 Two new entries a month in 2027.
 
-**#03 · Motivation is open-loop. Habits are closed-loop.** Feedback control: why small corrections beat a big start.
+**#04 · How GPS finds your route.** Dijkstra's algorithm spreading across the streets of Tirana.
 
 Coming later:
 
-- **How does GPS find your route?** Dijkstra's algorithm spreading across the streets of Tirana.
 - **Circles that draw a heart.** A Fourier series, just in time for Valentine's Day.
 - **The tree that straightens itself.** RRT\*, the sequel to entry #01.
 
