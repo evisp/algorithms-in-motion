@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aim"
+version = "0.1.0"
+description = "Shared brand and rendering library for Algorithms in Motion"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "opencv-python>=4.8", "cairocffi>=1.6", "pillow>=10.0"]
+
+[tool.setuptools]
+packages = ["aim"]
+
+[tool.setuptools.package-data]
+aim = ["fonts/*.ttf", "fonts/*.txt"]

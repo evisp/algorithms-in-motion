@@ -1,32 +1,109 @@
-# Algorithms in Motion
+<p align="center">
+  <img src="brand/banner.png" alt="AiM, Algorithms in Motion" width="100%">
+</p>
 
-Short animated visualizations of ideas from robotics, motion planning and
-machine learning. Each entry is one self-contained folder with its code,
-a short explanation and the rendered media.
+<p align="center">
+  Short animations that each explain one idea from algorithms, robotics or machine learning,<br>
+  with open code you can run, change and learn from.
+</p>
 
-| #  | Title | Idea | Preview |
-|----|-------|------|---------|
-| 01 | [Rapidly-exploring Christmas Tree](01-rapidly-exploring-christmas-tree/) | An RRT grows inside a tree-shaped free space; ornaments are obstacles with safety zones | [GIF](01-rapidly-exploring-christmas-tree/media/rapidly_exploring_christmas_tree.gif) |
+<p align="center">
+  <a href="#gallery">Gallery</a> ·
+  <a href="#next-up">Next up</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-each-entry-works">How each entry works</a> ·
+  <a href="#about">About</a>
+</p>
 
-## Setup (Ubuntu)
+---
+
+## Gallery
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="entries/01-rapidly-exploring-christmas-tree/">
+        <img src="entries/01-rapidly-exploring-christmas-tree/media/01-rapidly-exploring-christmas-tree.gif" alt="An RRT growing into a Christmas tree">
+      </a>
+      <br><b>#01 · A robot grew this tree.</b>
+      <br><sub>Rapidly-exploring random tree with safety zones</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br><br><br><b>#02 · 5 goals at once.</b>
+      <br><sub>Potential fields: why a robot pulled in five directions goes nowhere</sub>
+      <br><br><i>January 2027</i>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br><br><br><b>#03 · Motivation is open-loop.</b>
+      <br><sub>Feedback control: why small corrections beat a big start</sub>
+      <br><br><i>January 2027</i>
+    </td>
+  </tr>
+</table>
+
+## Next up
+
+Two new entries a month in 2027. Coming soon:
+
+- **How does GPS find your route?** Dijkstra's algorithm spreading across the streets of Tirana.
+- **Circles that draw a heart.** A Fourier series, just in time for Valentine's Day.
+- **The tree that straightens itself.** RRT\*, the sequel to entry #01.
+
+## Quick start
+
+Tested on Ubuntu with Python 3.10+.
 
 ```bash
-sudo apt update && sudo apt install -y python3-venv ffmpeg libcairo2
-python3 -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
+sudo apt install -y python3-venv ffmpeg libcairo2
+git clone https://github.com/evisp/algorithms-in-motion.git
+cd algorithms-in-motion
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+
+cd entries/01-rapidly-exploring-christmas-tree
+python main.py keyframes    # three stills, in seconds
+python main.py video        # the full MP4 and GIF, about 20 seconds
 ```
 
-Then run any entry from its folder, for example:
+## How each entry works
 
-```bash
-cd 01-rapidly-exploring-christmas-tree
-python xmas_rrt.py video
+Every entry is one folder with three things:
+
+| | |
+|---|---|
+| **The idea** | A README that explains the concept in plain words, like a short tutorial. |
+| **The code** | One `main.py`: the algorithm in a single, commented function, kept separate from the drawing. |
+| **Try this** | Small changes to make yourself, so the animation becomes an exercise. |
+
+All entries share the [`aim/`](aim/) library for the look: palette, fonts, the branded frame, glow and export.
+In every animation, the colors mean the same thing:
+
+| Color | Meaning |
+|---|---|
+| Teal `#3DD6C6` | exploring, searching, learning in progress |
+| Gold `#F5C451` | the answer: the path found, the best result |
+| Coral `#FF5D73` | risk: obstacles, errors |
+| White `#EEF2F6` | the robot or agent |
+
+## Repository layout
+
+```
+algorithms-in-motion/
+├── aim/          shared library: palette, fonts, frame, logo, rendering, export
+├── brand/        logo and banner files (rendered by brand/make_brand.py)
+├── entries/      one folder per entry: main.py, README.md, media/
+├── templates/    a working starter entry to copy for the next one
+└── CLAUDE.md     guidelines for building new entries with Claude Code
 ```
 
-## Adding a new entry
+## License
 
-1. Create a folder `NN-short-name/` with the script, a `README.md` and a `media/` folder.
-2. Add any new libraries to `requirements.txt`.
-3. Add a row to the table above.
+Code: [MIT](LICENSE). Videos, images and texts: [CC BY 4.0](LICENSE-CONTENT.md), so you can reuse them with credit.
+Fonts: Sora and Inter, under the [SIL Open Font License](aim/fonts/).
+
+## About
+
+Made by **Evis Plaku**: researcher in autonomous navigation and motion planning, lecturer, and educator.
+The series turns ideas from robotics research and the classroom into short animations, one idea at a time.
+
+If an animation helped you understand something, a star on the repo helps others find it.

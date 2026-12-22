@@ -2,12 +2,15 @@
 .venv/
 __pycache__/
 *.pyc
+*.egg-info/
 
-# Scratch renders (keep final media in each entry's media/ folder)
+# Scratch renders (final media lives in each entry's media/ folder)
 frames/
 scratch/
-*_test.*
+media/preview.png
+
+# Windows download tags (WSL)
+*:Zone.Identifier
 
 # Editors / OS
 .DS_Store
-*:Zone.Identifier
