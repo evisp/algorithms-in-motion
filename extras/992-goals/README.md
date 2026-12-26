@@ -88,6 +88,8 @@ Some captions state results (for example "one sixth"). Check them if you change 
 | With a known shot position | 701 |
 | ...minus penalties: used for the heat map | 552 |
 
+The counter in the video shows 186 penalties because it counts all of them; 149 have a known position, and 701 - 149 = 552.
+
 Shot positions are public mostly from 2011 on. His first years at Manchester United and most of his first two seasons at Real Madrid are missing, so this is a map of the goals we can locate, not of all 992. Positions are the providers' estimates, not exact measurements.
 
 - Shot positions: Opta data collected by [pannadata](https://github.com/peteowen1/pannadata); one goal from [StatsBomb open data](https://github.com/statsbomb/open-data) and two from [Understat](https://understat.com).

@@ -35,6 +35,7 @@ class Frame:
     header: int = 110
     footer: int = 190
     margin: int = 64
+    label: str = ""          # shown instead of "#NN" in the header, e.g. "EXTRA"
 
     # ------------------------------------------------------------ geometry
     @property
@@ -75,8 +76,8 @@ class Frame:
 
         label = text.font("inter-medium", 23)
         text.draw(img, (m, 68), "ALGORITHMS IN MOTION", label, muted, tracking=0.24)
-        text.draw(img, (W - m, 68), f"#{self.number:02d}", label, muted, tracking=0.08,
-                  align="right")
+        text.draw(img, (W - m, 68), self.label or f"#{self.number:02d}", label, muted,
+                  tracking=0.08, align="right")
 
         word, _ = logo.wordmark(40, ring=False)
         wh, ww = word.shape[:2]

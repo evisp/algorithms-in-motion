@@ -8,7 +8,12 @@
 </p>
 
 <p align="center">
+  <b>Here from LinkedIn?</b> Click any animation to see how it works, step by step.
+</p>
+
+<p align="center">
   <a href="#gallery">Gallery</a> ·
+  <a href="#extras">Extras</a> ·
   <a href="#next-up">Next up</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#how-each-entry-works">How each entry works</a> ·
@@ -45,6 +50,32 @@
   </tr>
 </table>
 
+## Extras
+
+Longer pieces outside the numbered series, for ideas that need more than a few seconds.
+
+<table>
+  <tr>
+    <td width="45%" align="center" valign="top">
+      <a href="extras/992-goals/">
+        <img src="extras/992-goals/media/992-goals.gif" alt="Hills rising over a football pitch where Cristiano Ronaldo scored from, then flattening into a heat map">
+      </a>
+    </td>
+    <td width="55%" valign="top">
+      <h3>992 goals, one heat map.</h3>
+      <sub>Kernel density estimation</sub>
+      <p>Where does Cristiano Ronaldo score from? Plot his goals and you get hundreds of overlapping dots. Put a small hill on every dot, add the hills up, and a map appears.</p>
+      <p><b>Half of the goals on the map come from an area one sixth the size of the penalty box.</b></p>
+      <p><sub>The map uses the 552 non-penalty goals with a known shot position.</sub></p>
+      <p>
+        <a href="extras/992-goals/">How it works</a> ·
+        <a href="extras/992-goals/media/992-goals.mp4">Full video (90 s)</a> ·
+        <a href="#make-the-992-goals-video">Make it yourself</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 ## Next up
 
 Two new entries a month in 2027.
@@ -71,6 +102,23 @@ cd entries/01-rapidly-exploring-christmas-tree
 python main.py keyframes    # three stills, in seconds
 python main.py video        # the full MP4 and GIF, about 20 seconds
 ```
+
+The results land in that entry's `media/` folder.
+
+### Make the 992 goals video
+
+After the setup above, from the repository root:
+
+```bash
+source .venv/bin/activate
+cd extras/992-goals
+pip install -r requirements.txt
+python data.py              # once: downloads about 100 MB of shot data
+python main.py keyframes    # three stills and the cover, in seconds
+python main.py video        # the 90-second MP4 and the GIF, several minutes
+```
+
+The video is saved as `extras/992-goals/media/992-goals.mp4`.
 
 ## How each entry works
 
@@ -100,6 +148,7 @@ algorithms-in-motion/
 ├── aim/          shared library: palette, fonts, frame, logo, rendering, export
 ├── brand/        logo and banner files (rendered by brand/make_brand.py)
 ├── entries/      one folder per entry: main.py, README.md, media/
+├── extras/       longer pieces outside the numbered series
 ├── templates/    a working starter entry to copy for the next one
 └── CLAUDE.md     guidelines for building new entries with Claude Code
 ```
@@ -107,6 +156,7 @@ algorithms-in-motion/
 ## License
 
 Code: [MIT](LICENSE). Videos, images and texts: [CC BY 4.0](LICENSE-CONTENT.md), so you can reuse them with credit.
+Football data used by the extras belongs to its providers and is not covered by these licenses.
 Fonts: Sora and Inter, under the [SIL Open Font License](aim/fonts/).
 
 ## About
