@@ -1,0 +1,4 @@
+# on top of the repository's own requirements
+pandas>=2.0
+scipy>=1.10
+pyarrow>=14
