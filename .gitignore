@@ -14,3 +14,6 @@ media/preview.png
 
 # Editors / OS
 .DS_Store
+
+# Downloaded data belongs to its providers
+extras/*/data/
